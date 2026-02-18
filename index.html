@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conference Ticket Generator</title>
+      <link rel="stylesheet" href="./prince/style.css">
+</head>
+<body>
+  <main class="container">
+
+       <section class="form-section">
+      <h1>Generate Your Conference Ticket</h1>
+
+      <form id="ticketForm">
+
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" name="fullName" placeholder="Enter your name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="name@example.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="github">GitHub Username</label>
+          <input type="text" id="github" name="github" placeholder="githubusername" required>
+        </div>
+
+        <button type="submit" class="btn">Generate My Ticket</button>
+      </form>
+    </section>
+
+        <section class="ticket-section">
+      <div class="ticket-card" id="ticketCard">
+        <h2 class="ticket-title">Conference Ticket</h2>
+        <p class="ticket-name" id="ticketName">Full Name</p>
+        <p class="ticket-email" id="ticketEmail">Email</p>
+        <p class="ticket-github" id="ticketGithub">GitHub</p>
+      </div>
+    </section>
+
+   
+   
+</body>
+</html>
